@@ -1,3 +1,8 @@
-list=[1,2,3,4,5,6]
-list.clear()
-print(list)
+student={
+    "name":"aryan",
+    "age":"24",
+    "address":"nagpur"
+}
+print(student)
+student.clear()
+print(student)
