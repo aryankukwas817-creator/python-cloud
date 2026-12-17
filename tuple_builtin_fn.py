@@ -1,0 +1,10 @@
+a=(10,25,38,10,69,38,10,10)
+# print(a.count(10))
+# print(a.count(38))
+# print(a.index(38))
+# print(a.index(38))
+# print(a.index(69))
+
+print(min(a))
+print(max(a))
+print(len(a))
