@@ -1,0 +1,9 @@
+a=(5,2)
+print(type(a))
+print(a)
+b=(5,)
+print(type(b))
+print(b)
+c="aryan",62.36,69
+print(type(c))
+print(c)
