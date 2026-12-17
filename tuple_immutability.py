@@ -1,8 +1,7 @@
-a=[1,2,3,4,5]
-a[1]=10
-print(a)
 numbers=(10,20,30)
-# numbers[1] = 90
-
-numbers = numbers[:1] + (99,) + numbers[2:]
+numbers=numbers[:1]+(99,)+numbers[2:]
 print(numbers)
+
+# a=(1,55,99,77,55,33)
+# a=a[:1]+(66)+a[4:]
+# print(a)
