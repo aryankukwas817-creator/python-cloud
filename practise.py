@@ -1,5 +1,13 @@
-for i in range(1,30):
-    print(i,end="\t")
+# def cube():
+#       a=int(input("enter number"))
+#       b=int(input("enter number"))
+#       c=a*a*a
+#       print("cube root is ",c)
+# cube()
 
-for i in range(0,28,4):
-    print(i,end=" ")
+def reminder():
+      a=int(input("enter number"))
+      b=int(input("enter number"))
+      c=a%b
+      print("reminder = ",c)
+reminder()
